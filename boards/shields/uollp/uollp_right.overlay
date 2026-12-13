@@ -1,4 +1,4 @@
-#include "uollp.overlay"
+#include "uollp.dtsi"
 
 &matrix_transform4x5x2 { col-offset = <6>; };
 &matrix_transform4x6x2 { col-offset = <6>; };
